@@ -1,0 +1,14 @@
+{
+  "name": "travel-planner",
+  "version": "2.0.0",
+  "private": true,
+  "description": "多人即時協作旅遊規劃 Web App (GitHub + Supabase + Vercel)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && npx serve dist"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
